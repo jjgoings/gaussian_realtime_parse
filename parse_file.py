@@ -291,9 +291,9 @@ def decode_iops(self):
                self.iops[iop].append('No external field')
             if (key % 1000 % 10) == 1:
                self.iops[iop].append('Electric Dipole')
-            if (key % 1000 % 100)/10 == 1:
+            if (key % 1000 % 100)//10 == 1:
                self.iops[iop].append('Electric Quadrupole')
-            if (key % 1000 % 1000)/100 == 1:
+            if (key % 1000 % 1000)//100 == 1:
                self.iops[iop].append('Magnetic Dipole')
             if (key // 1000) == 1:
                self.iops[iop].append('Velocity Gauge')
@@ -321,9 +321,9 @@ def decode_iops(self):
                self.iops[iop].append('Print orbital occu. num')
             elif (key % 10) == 2:
                self.iops[iop].append('Print orbital energy + orbital occu. num')
-            elif (key % 100)/10 == 1:
+            elif (key % 100)//10 == 1:
                self.iops[iop].append('Print electron density difference')
-            elif (key % 100)/100 == 1:
+            elif (key % 100)//100 == 1:
                self.iops[iop].append('Debug print')
         elif iop == '142':
             key = int(self.iops[iop][0])
